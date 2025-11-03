@@ -1,0 +1,11 @@
+REFERENCES (Assignment 1 - Frontend Only)
+-------------------------------------------------
+React Official Docs – https://react.dev/
+React Router Basics – https://reactrouter.com/en/main/start/tutorial
+W3Schools React Tutorial – https://www.w3schools.com/react/
+MDN Web Docs: Array.map() – https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+MDN Web Docs: React useState – https://developer.mozilla.org/en-US/docs/Web/React/useState
+
+Note:
+- Passwords are stored in plain text in this mock front end ONLY because Assignment 1 is frontend only.
+- Assignment 2 will move login/security to Node.js backend with proper hashing & session logic.
